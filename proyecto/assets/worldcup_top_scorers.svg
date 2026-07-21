@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300">
+  <style>
+    .bg{fill:#0f172a}
+    .bar{fill:#2B90B6}
+    .label{fill:#fff;font:14px sans-serif}
+    .title{fill:#fff;font:20px sans-serif}
+  </style>
+  <rect class="bg" width="800" height="300" rx="8"/>
+  <text x="24" y="36" class="title">Máximos goleadores (al 06-07-2026)</text>
+  <!-- Bars: Messi 7, Mbappé 7, Haaland 7, Kane 4, Bellingham 4 -->
+  <!-- Scale: max 8 -> width 520 -->
+  <g transform="translate(24,60)">
+    <text x="0" y="16" class="label">Lionel Messi (ARG) — 7</text>
+    <rect x="220" y="4" width="420" height="18" class="bar" rx="4"/>
+
+    <text x="0" y="56" class="label">Kylian Mbappé (FRA) — 7</text>
+    <rect x="220" y="44" width="420" height="18" class="bar" rx="4"/>
+
+    <text x="0" y="96" class="label">Erling Haaland (NOR) — 7</text>
+    <rect x="220" y="84" width="420" height="18" class="bar" rx="4"/>
+
+    <text x="0" y="136" class="label">Harry Kane (ENG) — 4</text>
+    <rect x="220" y="124" width="240" height="18" class="bar" rx="4"/>
+
+    <text x="0" y="176" class="label">Jude Bellingham (ENG) — 4</text>
+    <rect x="220" y="164" width="240" height="18" class="bar" rx="4"/>
+  </g>
+</svg>

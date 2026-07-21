@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400">
+  <style>
+    .bg{fill:#ffffff}
+    .title{font:20px sans-serif; fill:#0f172a}
+    .city{font:12px sans-serif; fill:#0f172a}
+    .dot{fill:#de4b4b}
+  </style>
+  <rect class="bg" width="900" height="400"/>
+  <text x="20" y="36" class="title">Sedes (muestra): MetLife, Mexico City, Toronto, Los Angeles</text>
+  <!-- simple illustrative markers -->
+  <g transform="translate(40,60)">
+    <rect x="0" y="0" width="360" height="260" fill="#eef2ff" rx="8"/>
+    <text x="12" y="24" class="city">Estados Unidos</text>
+    <circle class="dot" cx="280" cy="60" r="6"/>
+    <text x="290" y="64" class="city">MetLife (East Rutherford)</text>
+
+    <text x="12" y="120" class="city">México</text>
+    <circle class="dot" cx="180" cy="160" r="6"/>
+    <text x="190" y="164" class="city">Estadio Azteca (Mexico City)</text>
+
+    <text x="12" y="200" class="city">Canadá</text>
+    <circle class="dot" cx="100" cy="220" r="6"/>
+    <text x="110" y="224" class="city">BMO Field (Toronto)</text>
+
+    <text x="12" y="260" class="city">Ejemplo adicional</text>
+    <circle class="dot" cx="320" cy="240" r="6"/>
+    <text x="330" y="244" class="city">SoFi Stadium (Los Angeles)</text>
+  </g>
+</svg>
